@@ -94,10 +94,8 @@ Expected outputs:
 ```
 .
 ├── GroupNo26.circ              # Logisim project (main = complete network)
-├── docs/
-│   └── GroupNo26_report.pdf    # Full technical report
+├── GroupNo26_report.pdf        # Full technical report
 ├── README.md
-└── .gitignore
 ```
 
 The full report covers the weight table (FXP(6,10) hex values), the complete PLAN look-up table, per-module tests, and the per-neuron results for all six test inputs.
